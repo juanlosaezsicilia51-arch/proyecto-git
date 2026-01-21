@@ -1,1 +1,1 @@
-# proyecto Dit - Practica
+# proyecto Dit - Modificado en desarrollo
